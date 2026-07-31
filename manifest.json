@@ -1,0 +1,19 @@
+{
+    "app":  {
+                "versao":  "0.2.0",
+                "notas":  [
+                              "Canal oficial de atualizações configurado no GitHub",
+                              "Nova voz neural brasileira disponível nas configurações"
+                          ],
+                "download_url":  "https://github.com/rayssamayarax/contwise-updates/releases/latest/download/ContWiseSetup.exe"
+            },
+    "checklist":  {
+                      "versao":  1,
+                      "notas":  [
+                                    "Catálogo inicial do ContWise"
+                                ],
+                      "itens":  [
+
+                                ]
+                  }
+}
