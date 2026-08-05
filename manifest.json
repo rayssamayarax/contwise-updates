@@ -1,20 +1,12 @@
 {
   "app": {
-    "versao": "0.2.3",
+    "versao": "0.2.4",
     "notas": [
-      "Ao concluir uma etapa, o ContWise avanca automaticamente para a proxima tarefa pendente.",
-      "Ao fechar, o ContWise pode continuar aberto em segundo plano na bandeja do Windows.",
-      "Nova opcao para iniciar o ContWise junto com o Windows.",
-      "Backup diario automatico do banco de dados e relatorio das observacoes.",
-      "Configuracao do Notion pela tela de configuracoes para salvar o backup na conta escolhida.",
-      "O botao de atualizacao agora baixa e abre o instalador automaticamente.",
-      "Nova configuracao de horario diario do backup e botao para testar o backup agora.",
-      "O checklist de novas empresas agora comeca em branco.",
-      "Nova tarefa no checklist: Verificar CFOPs de devolucao nos fornecedores.",
-      "Fechamentos em andamento sao retomados ao reabrir o ContWise.",
-      "Agora e possivel informar competencia inicial e final para criar mais de uma competencia de uma vez."
+      "O teste de backup agora mostra o erro detalhado retornado pelo Notion.",
+      "O ID da pagina do Notion agora e normalizado ao salvar ou testar, inclusive quando for colado como URL.",
+      "Mantem as melhorias da versao 0.2.3: checklist em branco, CFOPs de devolucao, retomada de fechamento e competencia inicial/final."
     ],
-    "download_url": "https://github.com/rayssamayarax/contwise-updates/releases/download/v0.2.3/ContWiseSetup.exe"
+    "download_url": "https://github.com/rayssamayarax/contwise-updates/releases/download/v0.2.4/ContWiseSetup.exe"
   },
   "checklist": {
     "versao": 1,
