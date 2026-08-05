@@ -1,14 +1,15 @@
 {
   "app": {
-    "versao": "0.2.1",
+    "versao": "0.2.2",
     "notas": [
       "Ao concluir uma etapa, o ContWise avanca automaticamente para a proxima tarefa pendente.",
       "Ao fechar, o ContWise pode continuar aberto em segundo plano na bandeja do Windows.",
       "Nova opcao para iniciar o ContWise junto com o Windows.",
       "Backup diario automatico do banco de dados e relatorio das observacoes.",
-      "Configuracao do Notion pela tela de configuracoes para salvar o backup na conta escolhida."
+      "Configuracao do Notion pela tela de configuracoes para salvar o backup na conta escolhida.",
+      "O botao de atualizacao agora baixa e abre o instalador automaticamente."
     ],
-    "download_url": "https://github.com/rayssamayarax/contwise-updates/releases/download/v0.2.1/ContWiseSetup.exe"
+    "download_url": "https://github.com/rayssamayarax/contwise-updates/releases/download/v0.2.2/ContWiseSetup.exe"
   },
   "checklist": {
     "versao": 1,
