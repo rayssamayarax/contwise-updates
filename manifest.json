@@ -1,19 +1,20 @@
 {
-    "app":  {
-                "versao":  "0.2.0",
-                "notas":  [
-                              "Canal oficial de atualizações configurado no GitHub",
-                              "Nova voz neural brasileira disponível nas configurações"
-                          ],
-                "download_url":  "https://github.com/rayssamayarax/contwise-updates/releases/latest/download/ContWiseSetup.exe"
-            },
-    "checklist":  {
-                      "versao":  1,
-                      "notas":  [
-                                    "Catálogo inicial do ContWise"
-                                ],
-                      "itens":  [
-
-                                ]
-                  }
+  "app": {
+    "versao": "0.2.1",
+    "notas": [
+      "Ao concluir uma etapa, o ContWise avanca automaticamente para a proxima tarefa pendente.",
+      "Ao fechar, o ContWise pode continuar aberto em segundo plano na bandeja do Windows.",
+      "Nova opcao para iniciar o ContWise junto com o Windows.",
+      "Backup diario automatico do banco de dados e relatorio das observacoes.",
+      "Configuracao do Notion pela tela de configuracoes para salvar o backup na conta escolhida."
+    ],
+    "download_url": "https://github.com/rayssamayarax/contwise-updates/releases/download/v0.2.1/ContWiseSetup.exe"
+  },
+  "checklist": {
+    "versao": 1,
+    "notas": [
+      "Catalogo inicial do ContWise"
+    ],
+    "itens": []
+  }
 }
