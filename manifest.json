@@ -1,12 +1,12 @@
 {
   "app": {
-    "versao": "0.2.4",
+    "versao": "0.2.5",
     "notas": [
-      "O teste de backup agora mostra o erro detalhado retornado pelo Notion.",
-      "O ID da pagina do Notion agora e normalizado ao salvar ou testar, inclusive quando for colado como URL.",
-      "Mantem as melhorias da versao 0.2.3: checklist em branco, CFOPs de devolucao, retomada de fechamento e competencia inicial/final."
+      "Corrige a retomada de fechamentos em andamento ao reabrir o ContWise.",
+      "Ao iniciar a mesma empresa e competencia, o ContWise agora reutiliza o fechamento aberto em vez de criar outro do zero.",
+      "Ao sair do aplicativo, o fechamento aberto e pausado para preservar o progresso."
     ],
-    "download_url": "https://github.com/rayssamayarax/contwise-updates/releases/download/v0.2.4/ContWiseSetup.exe"
+    "download_url": "https://github.com/rayssamayarax/contwise-updates/releases/download/v0.2.5/ContWiseSetup.exe"
   },
   "checklist": {
     "versao": 1,
